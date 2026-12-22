@@ -1,7 +1,7 @@
 {
-  "versionCode": 704,
-  "versionName": "0.7.4",
-  "apk": "ATLAS-0.7.4.apk",
-  "sha256": "a01f545c4ab36ad92c89b49e986151c0660801a667c11f15b9417b84d37186a3",
-  "notes": "Notifikasi solat dengan bunyi beep, sandaran automatik ke Drive, kunci aplikasi, masa tamat acara, tapis unit takwim, kelas seterusnya di Utama, edit dan padam bil serta cuti peristiwa. Nama sekolah kini ditetapkan dalam Tetapan."
+  "versionCode": 705,
+  "versionName": "0.7.5",
+  "apk": "ATLAS-0.7.5.apk",
+  "sha256": "e43782265a8caf2c46090bab1b954e4dbe87a01c81a22304a863fba98f0ef4e1",
+  "notes": "Halaman Semak notifikasi: kebenaran, penjimat bateri, notifikasi seterusnya dan berapa saat notifikasi terakhir lewat. Pilihan Guna penggera sistem untuk notifikasi yang lebih tepat masa."
 }
