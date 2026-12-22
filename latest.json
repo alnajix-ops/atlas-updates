@@ -1,7 +1,7 @@
 {
-  "versionCode": 705,
-  "versionName": "0.7.5",
-  "apk": "ATLAS-0.7.5.apk",
-  "sha256": "e43782265a8caf2c46090bab1b954e4dbe87a01c81a22304a863fba98f0ef4e1",
-  "notes": "Halaman Semak notifikasi: kebenaran, penjimat bateri, notifikasi seterusnya dan berapa saat notifikasi terakhir lewat. Pilihan Guna penggera sistem untuk notifikasi yang lebih tepat masa."
+  "versionCode": 706,
+  "versionName": "0.7.6",
+  "apk": "ATLAS-0.7.6.apk",
+  "sha256": "6b5a43a325e4a26f31c3ba316a570920b03549fe5a72a5d6c3edf3c51e1746a6",
+  "notes": "Pilihan bunyi notifikasi: Kompas, Gamelan, Kayu, Titis, Fajar, Burung, Beep atau bunyi telefon. Bunyi waktu solat dan acara boleh dipilih berasingan."
 }
